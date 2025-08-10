@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="200">
+<rect x="10" y="10" width="340" height="180" fill="#eef7ff" stroke="#333"/>
+<text x="20" y="35" font-size="16" font-family="Arial">Top view: 6 balls (2 rows x 3)</text>
+<!-- Draw circles -->
+<g fill="#88c" stroke="#334" stroke-width="1">
+  <circle cx="80" cy="80" r="20"/>
+  <circle cx="140" cy="80" r="20"/>
+  <circle cx="200" cy="80" r="20"/>
+  <circle cx="80" cy="140" r="20"/>
+  <circle cx="140" cy="140" r="20"/>
+  <circle cx="200" cy="140" r="20"/>
+</g>
+<rect x="50" y="60" width="170" height="120" fill="none" stroke="#000" stroke-dasharray="4 3"/>
+<text x="230" y="130" font-size="12" font-family="Arial">Package outline</text>
+</svg>

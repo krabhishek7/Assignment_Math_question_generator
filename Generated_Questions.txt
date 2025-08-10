@@ -1,0 +1,30 @@
+@title Quantitative Math Assessment - Counting and Geometry
+@description Two MCQs generated similar to given base questions, preserving LaTeX and including images.
+
+@question A cafeteria offers 4 types of sandwiches and 3 types of drinks. A meal consists of 1 sandwich and 1 drink. How many different meals are possible?
+@instruction Choose the correct count of possible meals.
+@difficulty easy
+@Order 1
+@option Six
+@@option Twelve
+@option Seven
+@option Nine
+@explanation There are 4 independent choices for sandwiches and 3 for drinks. By the Rule of Product, total meals = 4 \times 3 = 12.
+@subject Quantitative Math
+@unit Data Analysis & Probability
+@topic Counting & Arrangement Problems
+@plusmarks 1
+
+@question The top view of a rectangular package holds 8 tightly packed identical spheres arranged in 2 rows of 4. If each sphere has radius r = 1.5 cm, which dimensions (in cm) are closest to those of the rectangular package?
+@instruction Choose the closest set of dimensions (Length × Width × Height).
+@difficulty moderate
+@Order 2
+@option 3 × 6 × 3
+@option 3 × 8 × 6
+@@option 3 × 12 × 6
+@option 6 × 12 × 6
+@explanation With radius r = 1.5 cm, diameter d = 3 cm. In 2 rows and 4 columns, top-view footprint is 4d by 2d → 12 cm by 6 cm. Height equals one diameter for a single-layer package → 3 cm. So closest is 3 × 12 × 6.
+@subject Quantitative Math
+@unit Geometry and Measurement
+@topic Area & Volume
+@plusmarks 1

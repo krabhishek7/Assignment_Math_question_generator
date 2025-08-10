@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="200">
+<rect x="10" y="10" width="340" height="180" fill="#f7f7f7" stroke="#333"/>
+<text x="20" y="35" font-size="16" font-family="Arial">Uniform Choices</text>
+<line x1="20" y1="45" x2="340" y2="45" stroke="#555"/>
+<text x="25" y="70" font-size="14" font-family="Arial">Shirt: Tan, Red, White, Yellow</text>
+<text x="25" y="95" font-size="14" font-family="Arial">Pants: Black, Khaki, Navy</text>
+<text x="25" y="140" font-size="12" font-family="Arial" fill="#555">Illustrative table for a similar combinatorics setup</text>
+</svg>
